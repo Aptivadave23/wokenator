@@ -13,7 +13,7 @@ The Wokenator is a revolutionary .NET package that allows you, the woke hive min
 Using the Wokenator is simple. Just install the NuGet package and you're ready to go.
 
 ```csharp
-using Aptivadave.Wokenator;
+using Wokenator;
 
 // Get a random woke phrase
 var phrase = Phrasebook.GetRandomPhrase();
