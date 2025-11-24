@@ -1,0 +1,34 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<Nullable>enable</Nullable>
+		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+
+		<!-- NuGet metadata -->
+		<PackageId>Aptivadave.Wokenator</PackageId>
+		<Version>0.1.1</Version>
+		<Authors>Aptiva Dave</Authors>
+		<Description>Random "woke" phrases that can be inserted into your projects.  This is a fun little tool I used to understand how to deploy packages.</Description>
+		<PackageLicenseExpression>Unlicense</PackageLicenseExpression>
+		<RepositoryUrl>https://github.com/Aptivadave23/wokenator</RepositoryUrl>
+		<PackageProjectUrl>https://github.com/Aptivadave23/wokenator</PackageProjectUrl>
+		<PackageReadmeFile>README.md</PackageReadmeFile>
+
+		<!-- Strongly recommended -->
+		<IncludeSymbols>true</IncludeSymbols>
+		<SymbolPackageFormat>snupkg</SymbolPackageFormat>
+	</PropertyGroup>
+
+	                                <ItemGroup>
+	                                  <Content Include="..\..\..\wokePhraseBook\data\wokes.en.json">
+	                                    <Pack>true</Pack>
+	                                    <PackagePath>content</PackagePath>
+	                                    <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+	                                  </Content>
+	                                </ItemGroup>	<!-- Include a README in the NuGet package if you keep one at repo root -->
+	<ItemGroup>
+		<None Include="../../../README.md" Pack="true" PackagePath="\" Condition="Exists('../../../README.md')" />
+	</ItemGroup>
+
+</Project>
