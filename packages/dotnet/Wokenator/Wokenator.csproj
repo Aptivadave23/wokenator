@@ -7,7 +7,7 @@
 
 		<!-- NuGet metadata -->
 		<PackageId>Aptivadave.Wokenator</PackageId>
-		<Version>0.1.1</Version>
+		<Version>0.1.2</Version>
 		<Authors>Aptiva Dave</Authors>
 		<Description>Random "woke" phrases that can be inserted into your projects.  This is a fun little tool I used to understand how to deploy packages.</Description>
 		<PackageLicenseExpression>Unlicense</PackageLicenseExpression>
